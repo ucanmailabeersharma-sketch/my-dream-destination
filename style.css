@@ -76,3 +76,68 @@ img:hover {
     width: 100%;
     
 }
+
+/* Layout and mobile fixes */
+.navbar {
+    padding: 14px 10px;
+    flex-wrap: wrap;
+}
+
+.navbar > a.active {
+    color: gold;
+    border-bottom: 2px solid gold;
+}
+
+.container {
+    margin: 20px auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card img:hover {
+    transform: scale(1.03);
+}
+
+.card h2 {
+    color: #c0392b;
+    margin: 12px 0 6px;
+}
+
+.card p {
+    margin: 0;
+}
+
+iframe {
+    max-width: 100%;
+    border: 0;
+    border-radius: 8px;
+}
+
+.footer {
+    background-color: #c0392b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+}
